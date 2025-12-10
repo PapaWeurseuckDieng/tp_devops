@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+    <!-- <link rel="stylesheet" href="site1/form.css"> -->
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    display: flex;
+    height:100vh ;
+}
+.sect1{  
+    background:linear-gradient(to top, rgb(1, 206, 192), #0dd7d1); 
+   width: 100%;
+   padding: 40px;
+
+
+}
+.sect2{
+    background-color: white;
+    width: 100%;
+    padding: 30px;
+} 
+h1{
+    font-size: 3.2em;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    /* text-shadow: 2px 2px 4px rgba(238, 232, 232, 0.5); */
+    font-weight: bold;
+}
+.dv2{
+    padding: 15px;
+}
+#name{
+    border: none;
+    padding: 10px;
+
+    background: none;
+}
+#email{
+    border: none;
+    background:none;
+    padding: 10px;
+}
+#message{
+    padding: 10px;
+    border: none;
+    background:none;
+}
+#checkbox{
+    color: rgb(224, 229, 230);
+}
+::placeholder{
+    color: rgb(224, 229, 230);;
+    font-size: 15px;
+}
+.btn{
+    padding: 15px;
+}
+#submit{
+    background: none;
+    border: 2px white solid ;
+    padding: 18px;
+    font-size: 1.0em;
+    color: white;
+}
+h3{
+    font-size: 1.5em;
+    font-style: normal;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+}
+.p1{
+    font-size: 1.3em;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.p2{
+    font-size: 1.15em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#im{
+    padding: 2px;
+    margin: 7px;
+    
+}
+img{
+    width: 5%;
+    height: 5%;
+}
+#fin{
+    font-size: 1.25em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#fn{
+    width: 2%;
+    height: 2%;
+}
+    </style>
+</head>
+
+<body>
+   <section class="container">
+    <section class="sect1">
+        <div class="dv1">
+            <h1>FORMULAIRE DE CONTACT</h1>
+        </div>
+        <br>
+        <br>
+        <div class="dv2">
+            <form action="" method="">
+               <label for="name"></label>
+               <input type="text" name="nom" id="name" placeholder="Enter your Name">
+               <br>
+                <hr  width="95%" color="white">
+             <br>
+             <br>
+             <br>
+               <label for="email"></label>
+               <input type="email" name="email" id="email" placeholder="Enter a valid email address">
+               <br>
+               <hr  width="95%" color="white">
+               <br>
+              <br>
+              <br>
+               <label for="message"></label>
+               <textarea name="message" id="message" cols="80" rows="8" placeholder="Enter your message"></textarea>
+               <br>
+               <hr  width="95%" color="white">
+               <br>
+               <br>
+               <input type="checkbox" name="checkbox" id="checkbox">
+               <label id="checkbox" for="checkbox">I agree to the terms and conditions</label>
+               <br>
+               <br>
+               <br>
+               <input type="submit" value="SOUMETTRE" name="submit" id="submit">
+            </form>
+        </div>
+    </section>
+    <section class="sect2">
+        <br>
+
+        <div class="dv3">
+            <h3>EMPLACEMENT</h3>
+        </div>
+        <br>
+        <br>
+        <div class="dv4">
+            <p class="p1">
+                28 Jackson Blvd Ste 1020 Chicago
+                <br>IL 60604-2340
+            </p>
+        </div>
+        <br><br><br><br><br><br><br><br><br><br>
+        <div class="dv5">
+            <p class="p2">
+                Ut enim ad minim veniam, quis nostrud exercice ullamco laboris nisi ut aliquip ex ea commodo conséquat.Dius aute irure dolor in reprehenderit in voluptate velit esse cillium dolore eu fugiat nulla pariatur. Excepteur sint occaceat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </div>
+        <br>
+        <br>
+        <div class="dv6">
+            <h3 >SUIVEZ NOUS</h3>
+            <br>
+            <a id="im" href="https://www.facebook.com/?locale=fr_FR" target="_blank"><img src="../../icons$/facebook.png" alt="" ></a>
+            <a  id="im" href="https://twitter.com/settings/account" target="_blank"><img src="../../icons$/twitter.png" alt=""></a>
+            <a  id="im" href="https://www.instagram.com/" target="_blank"><img src="../../icons$/instagram.png" alt=""></a>
+            <a  id="im" href="https://support.google.com/answer/2451065?hl=fr" target="_blank"><img src="../../icons$/google-plus.png" alt=""></a>
+        </div>
+        <br>
+        <br>
+        <div>
+            <p id="fin" href="#"><img id="fn" src="../../icons$/copyright.png" alt=""> 2021 Politique de confidentialité</p>
+        </div>
+    </section>
+   </section>
+   
+</body>
+</html>
